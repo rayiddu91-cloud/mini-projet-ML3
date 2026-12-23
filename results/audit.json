@@ -1,0 +1,92 @@
+{
+  "source": "https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce",
+  "archive_sha256": "967e41e04fc306fe604e2a693f488995a8b41e5047418f8a5c8e4abd6deca784",
+  "raw_tables": {
+    "customers": {
+      "rows": 99441,
+      "columns": 5,
+      "exact_duplicates": 0,
+      "missing": {}
+    },
+    "geolocation": {
+      "rows": 1000163,
+      "columns": 5,
+      "exact_duplicates": 261831,
+      "missing": {}
+    },
+    "order_items": {
+      "rows": 112650,
+      "columns": 7,
+      "exact_duplicates": 0,
+      "missing": {}
+    },
+    "order_payments": {
+      "rows": 103886,
+      "columns": 5,
+      "exact_duplicates": 0,
+      "missing": {}
+    },
+    "order_reviews": {
+      "rows": 99224,
+      "columns": 7,
+      "exact_duplicates": 0,
+      "missing": {
+        "review_comment_title": 87656,
+        "review_comment_message": 58247
+      }
+    },
+    "orders": {
+      "rows": 99441,
+      "columns": 8,
+      "exact_duplicates": 0,
+      "missing": {
+        "order_approved_at": 160,
+        "order_delivered_carrier_date": 1783,
+        "order_delivered_customer_date": 2965
+      }
+    },
+    "products": {
+      "rows": 32951,
+      "columns": 9,
+      "exact_duplicates": 0,
+      "missing": {
+        "product_category_name": 610,
+        "product_name_lenght": 610,
+        "product_description_lenght": 610,
+        "product_photos_qty": 610,
+        "product_weight_g": 2,
+        "product_length_cm": 2,
+        "product_height_cm": 2,
+        "product_width_cm": 2
+      }
+    },
+    "sellers": {
+      "rows": 3095,
+      "columns": 4,
+      "exact_duplicates": 0,
+      "missing": {}
+    },
+    "product_category_name_translation": {
+      "rows": 71,
+      "columns": 2,
+      "exact_duplicates": 0,
+      "missing": {}
+    }
+  },
+  "orders_unique": 99441,
+  "orders_without_documented_items": 775,
+  "feature_eligible": 98666,
+  "development_rows": 75443,
+  "prospective_test_rows_pre_label": 18835,
+  "development_positive": 7390,
+  "development_prevalence": 0.09795474729265803,
+  "development_feature_missing": {
+    "total_weight_g": 16,
+    "total_volume_cm3": 16,
+    "mean_product_photos": 1279,
+    "mean_description_len": 1279,
+    "distance_mean_km": 391,
+    "distance_max_km": 391,
+    "main_category": 1304
+  }
+}

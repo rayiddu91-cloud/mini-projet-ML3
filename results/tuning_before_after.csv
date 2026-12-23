@@ -1,0 +1,3 @@
+model,ap_default,ap_tuned,delta,delta_fold_1,delta_fold_2,delta_fold_3,n_configurations,search_fit_time_s,best_parameters
+Régression logistique,0.14230015640191562,0.14451516656234206,0.0022150101604264394,0.00024292769145044246,0.002874490337225283,0.0035276124526036623,10,8.8,"{""model__C"": 0.03, ""model__class_weight"": null}"
+Gradient boosting,0.12768106553150324,0.14110922674547116,0.01342816121396792,0.016526900603794234,0.007265980637311459,0.016491602400798056,8,41.2,"{""model__l2_regularization"": 1.0, ""model__max_iter"": 100, ""model__max_leaf_nodes"": 15}"

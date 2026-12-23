@@ -1,0 +1,16 @@
+{
+  "seed": 42,
+  "python": "3.13.18",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8",
+    "shap": "0.54.1",
+    "joblib": "1.5.3"
+  },
+  "runtime_seconds": 71.1,
+  "dataset_sha256": "967e41e04fc306fe604e2a693f488995a8b41e5047418f8a5c8e4abd6deca784",
+  "test_after_selection": true
+}

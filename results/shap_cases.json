@@ -1,0 +1,226 @@
+[
+  {
+    "case": "VP",
+    "order_id": "5b9e9502eca103a28ea22a94c65e3950",
+    "target": 1,
+    "probability": 0.15301702027321828,
+    "prediction": 1,
+    "base_value": -2.468739559811836,
+    "sum_shap": 0.7576081189563882,
+    "model_log_odds": -1.7111314408554477,
+    "residual_log_odds": 0.0,
+    "reconstructed_probability": 0.15301702027321826,
+    "context": {
+      "purchase": "2018-08-06 09:37:50",
+      "promised_days": "14",
+      "item_count": "1",
+      "total_price": 29.99,
+      "total_freight": 15.31,
+      "customer_state": "RJ",
+      "main_seller_state": "SP",
+      "main_category": "construcao_ferramentas_iluminacao",
+      "same_state_share": 0.0,
+      "distance_mean_km": 346.0231674304299
+    },
+    "top_contributions": [
+      {
+        "feature": "purchase_month_cos",
+        "shap": -0.6292426640949227,
+        "value": -0.8660254037844389
+      },
+      {
+        "feature": "promised_days",
+        "shap": 0.5316155265601171,
+        "value": 14.0
+      },
+      {
+        "feature": "customer_state_RJ",
+        "shap": 0.5279900144212482,
+        "value": 1.0
+      },
+      {
+        "feature": "same_state_share",
+        "shap": 0.21811706081336238,
+        "value": 0.0
+      },
+      {
+        "feature": "main_seller_state_SP",
+        "shap": 0.1498089487426951,
+        "value": 1.0
+      },
+      {
+        "feature": "customer_state_SP",
+        "shap": 0.10842976825289692,
+        "value": 0.0
+      }
+    ]
+  },
+  {
+    "case": "FN",
+    "order_id": "19b937e69325e082324396a05313613b",
+    "target": 1,
+    "probability": 0.054610675382850936,
+    "prediction": 0,
+    "base_value": -2.468739559811836,
+    "sum_shap": -0.3826278830899831,
+    "model_log_odds": -2.851367442901819,
+    "residual_log_odds": 0.0,
+    "reconstructed_probability": 0.054610675382850936,
+    "context": {
+      "purchase": "2018-07-17 22:31:11",
+      "promised_days": "8",
+      "item_count": "1",
+      "total_price": 60.0,
+      "total_freight": 9.17,
+      "customer_state": "SP",
+      "main_seller_state": "SP",
+      "main_category": "moveis_decoracao",
+      "same_state_share": 1.0,
+      "distance_mean_km": 28.082376728410942
+    },
+    "top_contributions": [
+      {
+        "feature": "promised_days",
+        "shap": 0.8621536777892056,
+        "value": 8.0
+      },
+      {
+        "feature": "purchase_month_cos",
+        "shap": -0.7109875458755953,
+        "value": -1.0
+      },
+      {
+        "feature": "same_state_share",
+        "shap": -0.3459787861177472,
+        "value": 1.0
+      },
+      {
+        "feature": "distance_mean_km",
+        "shap": -0.15006052860501767,
+        "value": 28.082376728410964
+      },
+      {
+        "feature": "main_seller_state_SP",
+        "shap": 0.1498089487426951,
+        "value": 1.0
+      },
+      {
+        "feature": "customer_state_SP",
+        "shap": -0.13800152323095974,
+        "value": 1.0
+      }
+    ]
+  },
+  {
+    "case": "FP",
+    "order_id": "e1d91f5481b7e7a48c0ceefd3feb4ba5",
+    "target": 0,
+    "probability": 0.15312512823593036,
+    "prediction": 1,
+    "base_value": -2.468739559811836,
+    "sum_shap": 0.7584420259240604,
+    "model_log_odds": -1.7102975338877757,
+    "residual_log_odds": 2.220446049250313e-16,
+    "reconstructed_probability": 0.15312512823593039,
+    "context": {
+      "purchase": "2018-07-21 18:20:23",
+      "promised_days": "24",
+      "item_count": "1",
+      "total_price": 207.0,
+      "total_freight": 28.22,
+      "customer_state": "PB",
+      "main_seller_state": "SP",
+      "main_category": "moveis_decoracao",
+      "same_state_share": 0.0,
+      "distance_mean_km": 2222.8306641766176
+    },
+    "top_contributions": [
+      {
+        "feature": "purchase_month_cos",
+        "shap": -0.7109875458755953,
+        "value": -1.0
+      },
+      {
+        "feature": "distance_mean_km",
+        "shap": 0.47369286335171923,
+        "value": 2222.8306641766176
+      },
+      {
+        "feature": "distance_max_km",
+        "shap": 0.37625401835334915,
+        "value": 2222.8306641766176
+      },
+      {
+        "feature": "same_state_share",
+        "shap": 0.21811706081336238,
+        "value": 0.0
+      },
+      {
+        "feature": "main_seller_state_SP",
+        "shap": 0.1498089487426951,
+        "value": 1.0
+      },
+      {
+        "feature": "customer_state_RJ",
+        "shap": -0.13199750360531204,
+        "value": 0.0
+      }
+    ]
+  },
+  {
+    "case": "SEUIL",
+    "order_id": "3891ed2dfed1d43066ed7d9f188ad89e",
+    "target": 0,
+    "probability": 0.1283399435783347,
+    "prediction": 1,
+    "base_value": -2.468739559811836,
+    "sum_shap": 0.5530226081605158,
+    "model_log_odds": -1.9157169516513202,
+    "residual_log_odds": 2.220446049250313e-16,
+    "reconstructed_probability": 0.12833994357833473,
+    "context": {
+      "purchase": "2018-07-18 16:19:51",
+      "promised_days": "21",
+      "item_count": "1",
+      "total_price": 199.0,
+      "total_freight": 20.3,
+      "customer_state": "PE",
+      "main_seller_state": "SP",
+      "main_category": "relogios_presentes",
+      "same_state_share": 0.0,
+      "distance_mean_km": 2135.1776610991624
+    },
+    "top_contributions": [
+      {
+        "feature": "purchase_month_cos",
+        "shap": -0.7109875458755953,
+        "value": -1.0
+      },
+      {
+        "feature": "distance_mean_km",
+        "shap": 0.44878164310043234,
+        "value": 2135.1776610991624
+      },
+      {
+        "feature": "distance_max_km",
+        "shap": 0.3564195922203873,
+        "value": 2135.177661099163
+      },
+      {
+        "feature": "same_state_share",
+        "shap": 0.21811706081336238,
+        "value": 0.0
+      },
+      {
+        "feature": "main_seller_state_SP",
+        "shap": 0.1498089487426951,
+        "value": 1.0
+      },
+      {
+        "feature": "promised_days",
+        "shap": 0.14598768345951404,
+        "value": 21.0
+      }
+    ]
+  }
+]

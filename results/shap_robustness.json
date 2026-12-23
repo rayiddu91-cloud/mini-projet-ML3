@@ -1,0 +1,23 @@
+{
+  "unit": "log-odds",
+  "sample": "validation du pli 3, modèle ajusté sur le train du pli 3",
+  "n_global": 500,
+  "n_subset_a": 250,
+  "n_subset_b": 250,
+  "spearman_active_features": 0.9769042405721752,
+  "top10_overlap": 9,
+  "background_n": 100,
+  "spearman_shap_permutation": 0.7008695652173912,
+  "top5_shap_permutation_common": [
+    "customer_state",
+    "distance_mean_km",
+    "main_seller_state",
+    "promised_days"
+  ],
+  "top5_shap_only": [
+    "purchase_month_cos"
+  ],
+  "top5_permutation_only": [
+    "same_state_share"
+  ]
+}

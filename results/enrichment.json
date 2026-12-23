@@ -1,0 +1,18 @@
+{
+  "selected_model": "Régression logistique",
+  "ap_with_distances": 0.14451516656234206,
+  "ap_without_distances": 0.14015403821532707,
+  "fold_ap_with": [
+    0.07722912125109248,
+    0.13676047405868627,
+    0.21955590437724748
+  ],
+  "fold_ap_without": [
+    0.07518266262301923,
+    0.1328969701609868,
+    0.21238248186197517
+  ],
+  "selected_variant": "with_distances",
+  "external_enrichment": false,
+  "note": "Même configuration; ablation sur les plis temporels, poids égal par pli."
+}

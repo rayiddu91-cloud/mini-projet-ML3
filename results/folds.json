@@ -1,0 +1,32 @@
+[
+  {
+    "fold": 1,
+    "train_n": 8578,
+    "validation_n": 8269,
+    "train_prevalence": 0.08556773140592212,
+    "validation_prevalence": 0.05127584955859233,
+    "train_latest_label_deadline": "2017-05-31",
+    "validation_start": "2017-06-01",
+    "validation_end": "2017-08-18"
+  },
+  {
+    "fold": 2,
+    "train_n": 19793,
+    "validation_n": 17135,
+    "train_prevalence": 0.06704390441065022,
+    "validation_prevalence": 0.09886197840676977,
+    "train_latest_label_deadline": "2017-08-31",
+    "validation_start": "2017-09-01",
+    "validation_end": "2017-12-12"
+  },
+  {
+    "fold": 3,
+    "train_n": 40139,
+    "validation_n": 30554,
+    "train_prevalence": 0.0797478761304467,
+    "validation_prevalence": 0.12250441840675526,
+    "train_latest_label_deadline": "2017-12-29",
+    "validation_start": "2018-01-01",
+    "validation_end": "2018-05-22"
+  }
+]
